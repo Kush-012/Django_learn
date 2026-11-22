@@ -42,17 +42,12 @@ string
 puid
 slug
 
-Create schema in models.py
+
 python manage.py makemigrations
 python manage.py migrate
-forms.py
 
-
-
-
-
-
-
-
-
+python manage.py shell
+from appName.models import modelName
+s=modelName.objects.all()   // printing all data
+print(s)
 
