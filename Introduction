@@ -54,5 +54,17 @@ Student.objects.get(id=1)
 Student.objects.filter(id=1).update(name="Rahul", email="rahul@gmail.com")   //updation
 Student.objects.filter(id=1).delete() //deletion
 
+3 ways to create user
 python manage.py createsuperuser
+from admin panel
+from shell
+Eg:
+from django.contrib.auth.models import User
 
+User.objects.create_user(
+    username="Kush",
+    email="kush@gmail.com",
+    password="12345"
+)
+
+User.objects.all() fetch all user
