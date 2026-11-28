@@ -68,3 +68,63 @@ User.objects.create_user(
 )
 
 User.objects.all() fetch all user
+
+
+
+
+
+
+
+
+Unit 6:
+
+from django.shortcuts import render
+from django.http import HttpResponse
+from django.contrib.auth import login,logout,authenticate
+from django.contrib.auth.decorators import login_required 
+
+
+@login_required
+def home(request):
+    return HttpResponse("home page")
+
+def logi_n(request):
+    user=authenticate(username='admin',password='admin')
+    if user is not None:
+        return HttpResponse("logged in")
+    else:
+        return HttpResponse("Invalid")
+
+def logou_t(request):
+    logout(request)
+    return HttpResponse("logged out")
+
+
+def create_cookie(request):
+    res=HttpResponse("created")
+    res.set_cookie('name','kush',max_age=3600)
+    return res
+
+def view_cookie(request):
+    c=request.COOKIES.get('name')
+    return HttpResponse(f"cookie is {c}")
+
+def delete_cookie(request):
+    res=HttpResponse("deleted")
+    res.delete_cookie('name')
+    return res  
+
+
+
+def create_session(request):
+    request.session['name']='kush'
+    return HttpResponse("created")
+
+def view_session(request):
+    c=request.session.get('name')
+    return HttpResponse(f"session is {c}")
+
+def delete_session(request):
+    request.session.flush()
+    return HttpResponse("deleted")  
+
