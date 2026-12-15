@@ -9,6 +9,10 @@ Steps	               With Virtual Environment	         Without Virtual Environme
 8. Create app	        python manage.py startapp myapp	            python manage.py startapp myapp
 9. Run server	        python manage.py runserver                  python manage.py runserver
 
+Path variable/parameter 
+/users/1
+Query parameter
+/users?id=1
 
 High level python web framework
 Designed for fast, secure and scaleable development
