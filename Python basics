@@ -1,0 +1,9 @@
+d={1:["book1","author1"],2:["book2","author2"]}
+for i in d:
+    print(i+" "+d[i][0]) 
+
+
+l=["apple","mango"]
+for i in l:
+    print(i) 
+
