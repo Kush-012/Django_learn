@@ -1,3 +1,15 @@
+Steps	               With Virtual Environment	         Without Virtual Environment
+1. Create folder	     mkdir MyProject	                      mkdir MyProject
+2. Enter folder	         cd MyProject	                         cd MyProject
+3. Create environment	python -m venv myenv	                      Skip
+4. Activate environment      	myenv\Scripts\activate	              Skip
+5. Install Django	   pip install django	                      pip install django
+6. Create project	     django-admin startproject mysite	   django-admin startproject mysite
+7. Enter project	        cd mysite                        	      cd mysite
+8. Create app	        python manage.py startapp myapp	            python manage.py startapp myapp
+9. Run server	        python manage.py runserver                  python manage.py runserver
+
+
 High level python web framework
 Designed for fast, secure and scaleable development
 Follows MVT (model view template)
