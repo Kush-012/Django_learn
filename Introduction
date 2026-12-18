@@ -14,6 +14,12 @@ Path variable/parameter
 Query parameter
 /users?id=1
 
+
+Student.objects.filter(id=1).delete(),
+Student.objects.filter(id=1).update(name="Rohan"),
+Student.objects.all(),Student.objects.get(id=1),
+Student.objects.create(name="Kush", age=21, email="kush@gmail.com", course=c)
+
 High level python web framework
 Designed for fast, secure and scaleable development
 Follows MVT (model view template)
