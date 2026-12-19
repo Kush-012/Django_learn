@@ -2,6 +2,11 @@ d={1:["book1","author1"],2:["book2","author2"]}
 for i in d:
     print(f"{i} {d[i][0]}") 
 
+{% for key, value in d.items %}
+    <h3>Key: {{ key }}</h3>
+    <p>Book: {{ value.0 }}</p>
+    <p>Author: {{ value.1 }}</p>
+{% endfor %}
 
 l=["apple","mango"]
 for i in l:
